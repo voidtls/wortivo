@@ -1,0 +1,1 @@
+import{A as e,j as t,ot as n}from"./index-BB_Z9bKF.js";import"./SpeakButton-B_uniIbN.js";import"./Translit-Dt7DcZ2Q.js";var r=n();function i({state:n}){return(0,r.jsx)(`span`,{className:`badge badge-${t[n]}`,children:e[n]})}export{i as t};

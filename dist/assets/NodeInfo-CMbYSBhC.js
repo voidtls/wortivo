@@ -1,0 +1,1 @@
+import{Jt as e,vt as t,yt as n}from"./index-B0be2XUd.js";var r=e();function i({state:e}){return(0,r.jsx)(`span`,{className:`badge badge-${n[e]}`,children:t[e]})}export{i as t};
